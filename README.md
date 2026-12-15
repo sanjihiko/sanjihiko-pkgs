@@ -1,4 +1,4 @@
-# sanjihiko-pkgs
+# sanjihiko-pkgs - vibecoded, beware!
 
 Personal Nix packages. Binary releases of closed-source apps are repackaged
 with `autoPatchelfHook`, and a scheduled GitHub Action keeps them up to date.
