@@ -1,4 +1,4 @@
-# paulin-pkgs
+# sanjihiko-pkgs
 
 Personal Nix packages. Binary releases of closed-source apps are repackaged
 with `autoPatchelfHook`, and a scheduled GitHub Action keeps them up to date.
@@ -24,21 +24,21 @@ so adding a package does not require editing `flake.nix`.
 
 ```nix
 # flake.nix of your system
-inputs.paulin-pkgs = {
-  url = "github:<user>/paulin-pkgs";
+inputs.sanjihiko-pkgs = {
+  url = "github:<user>/sanjihiko-pkgs";
   inputs.nixpkgs.follows = "nixpkgs";
 };
 
 # configuration.nix
 environment.systemPackages = [
-  inputs.paulin-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.umoupen
+  inputs.sanjihiko-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.umoupen
 ];
-# or: nixpkgs.overlays = [ inputs.paulin-pkgs.overlays.default ];
+# or: nixpkgs.overlays = [ inputs.sanjihiko-pkgs.overlays.default ];
 ```
 
 Unfree packages need `nixpkgs.config.allowUnfree = true` when used through the overlay.
 
-Update with `nix flake update paulin-pkgs`.
+Update with `nix flake update sanjihiko-pkgs`.
 
 ## Adding a package
 
