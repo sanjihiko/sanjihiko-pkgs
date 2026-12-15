@@ -25,7 +25,7 @@ so adding a package does not require editing `flake.nix`.
 ```nix
 # flake.nix of your system
 inputs.sanjihiko-pkgs = {
-  url = "github:<user>/sanjihiko-pkgs";
+  url = "github:sanjihiko/sanjihiko-pkgs";
   inputs.nixpkgs.follows = "nixpkgs";
 };
 
