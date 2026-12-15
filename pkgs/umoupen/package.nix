@@ -70,6 +70,9 @@ stdenv.mkDerivation {
     install -Dm755 Umoupen $out/libexec/umoupen/Umoupen
     install -Dm644 README.txt $out/share/doc/umoupen/README.txt
 
+    # icon (not shipped in the tarball; taken from the official AppImage)
+    install -Dm644 ${./umoupen.png} $out/share/icons/hicolor/256x256/apps/umoupen.png
+
     makeWrapper $out/libexec/umoupen/Umoupen $out/bin/umoupen \
       --prefix PATH : ${
         lib.makeBinPath [
@@ -92,9 +95,11 @@ stdenv.mkDerivation {
     (makeDesktopItem {
       name = "umoupen";
       desktopName = "Umoupen";
-      comment = "Drawing and animation app";
+      comment = "Animate and draw";
       exec = "umoupen %F";
       terminal = false;
+      icon = "umoupen";
+      startupWMClass = "Umoupen";
       categories = [
         "Graphics"
         "2DGraphics"
