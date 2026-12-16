@@ -2,7 +2,7 @@ name: update
 
 on:
   schedule:
-    - cron: "23 */6 * * *"
+    - cron: "23 * * * *" # hourly
   workflow_dispatch:
 
 permissions:
