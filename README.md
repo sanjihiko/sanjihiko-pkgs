@@ -49,7 +49,7 @@ Update with `nix flake update sanjihiko-pkgs`.
 
 ## CI
 
-`.github/workflows/update.yml` runs every 6 hours: for each package with an
+`.github/workflows/update.yml` runs every hour: for each package with an
 `update.sh` it runs the updater, rebuilds, and commits only if the build passes.
 
 Binary caches: do not push closed-source packages to a public cache; their
