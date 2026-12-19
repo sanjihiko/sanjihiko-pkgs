@@ -2,7 +2,7 @@ name: update
 
 on:
   schedule:
-    - cron: "23 * * * *" # hourly
+    - cron: "8,28,48 * * * *"   # staggered: a dropped tick is a non-event
   workflow_dispatch:
 
 permissions:
